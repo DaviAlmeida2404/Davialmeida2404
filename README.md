@@ -17,9 +17,11 @@
 
 ---
 ## 🐍 A cobrinha dos commits
-![Snake animation](https://github.com/DaviAlmeida2404/Davialmeida2404.git)/blob/output/github-contribution-grid-snake.svg)
+![Snake animation](https://github.com/DaviAlmeida2404/Davialmeida2404/blob/output/github-contribution-grid-snake.svg)
 
 ---
+
+
 
 
 ## 📫 Como me encontrar
