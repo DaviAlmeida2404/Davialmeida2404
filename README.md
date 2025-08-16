@@ -16,6 +16,10 @@
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
+## 🐍 A cobrinha dos commits
+![Snake animation](https://github.com/DaviAlmeida2404/Davialmeida2404.git)/blob/output/github-contribution-grid-snake.svg)
+
+---
 
 
 ## 📫 Como me encontrar
